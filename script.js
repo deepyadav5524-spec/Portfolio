@@ -31,12 +31,15 @@ chips.forEach((chip) => {
   });
 });
 
-// Replace missing images with a labelled placeholder
+// Hide images that haven't been added to assets/ yet (and their empty containers)
 function markMissing(img) {
-  const ph = document.createElement('div');
-  ph.className = 'img-missing';
-  ph.textContent = 'Image pending — add ' + img.getAttribute('src');
-  img.replaceWith(ph);
+  const fig = img.closest('figure') || img;
+  const group = fig.parentElement;
+  fig.remove();
+  if (group.matches('.gallery, .quad') && !group.querySelector('figure')) {
+    group.closest('.project')?.classList.add('no-media');
+    group.remove();
+  }
 }
 document.querySelectorAll('main img').forEach((img) => {
   if (img.complete && img.naturalWidth === 0) markMissing(img);
@@ -48,7 +51,7 @@ const box = document.querySelector('.lightbox');
 const boxImg = box.querySelector('img');
 const boxCap = box.querySelector('.lightbox__cap');
 document.addEventListener('click', (e) => {
-  const img = e.target.closest('.gallery img, .quad img, .project__thumb img');
+  const img = e.target.closest('.gallery img, .quad img, .project__thumb img, .split__fig img');
   if (!img) return;
   boxImg.src = img.src;
   boxImg.alt = img.alt;

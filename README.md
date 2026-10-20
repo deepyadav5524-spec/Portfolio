@@ -14,14 +14,18 @@ netlify.toml    Netlify config (publishes the repo root)
 
 ## Images
 
-Place these files in `assets/` using exactly these names. Any missing image shows a labelled placeholder until added.
+Files in `assets/` (names are case-sensitive on Netlify). If an image is missing, its figure is hidden automatically.
 
 | File | Content |
 |---|---|
-| machine-filling.png | Filling machine — liquid filling station |
-| machine-wick.png | Filling machine — wick pressing |
-| machine-bung.png | Filling machine — bung pressing |
-| machine-roller.png | Filling machine — roller capping |
+| machine-layout.png | Filling machine — process layout flowchart |
+| machine-filling.png | Filling machine — Station 1, liquid filling |
+| machine-wick.png | Filling machine — Station 2, wick pressing |
+| machine-bung.png | Filling machine — Station 3, bung pressing |
+| machine-roller.png | Filling machine — Station 4, roller capping |
+| machine-front.png | Filling machine — front view |
+| machine-back.png | Filling machine — rear view |
+| paperplate-machine.png | Paper plate making machine — team prototype |
 | dpec-geometry.png | Dissertation Fig. 1 — COMSOL geometry |
 | dpec-mesh.png | Dissertation Fig. 2 — mesh |
 | dpec-matlab.png | Dissertation Fig. 3 — MATLAB temperature profile |
