@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+.netlify/
+*.log
+
+# Private working notes — not for publishing
+Deepchand_Yadav_Portfolio_Handover.md
