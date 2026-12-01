@@ -221,6 +221,15 @@ details.more { border: 1px solid var(--line); border-radius: 10px; padding: 14px
 .case:first-of-type { border-top: 0; padding-top: 0; }
 .case > h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .case > p { max-width: 75ch; color: var(--muted); }
+.project-outlook { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 32px 0; }
+.project-outlook__panel { min-width: 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.project-outlook__label { margin: 0 0 12px; color: var(--accent); font: 500 .875rem/1.5 var(--mono); }
+.project-outlook__panel h4 { margin: 0 0 16px; font-size: 1.25rem; }
+.project-outlook__panel p { color: var(--muted); }
+.project-outlook__panel .project-outlook__label { color: var(--accent); }
+.project-outlook__panel .project-outlook__scope { margin: 16px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: .875rem; }
+.project-outlook__panel .steps { margin: 0; }
+@media (max-width: 760px) { .project-outlook { grid-template-columns: 1fr; } }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
 .stats div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .stats strong { display: block; font-family: var(--mono); font-size: 2.2rem; color: var(--accent); font-weight: 500; line-height: 1.1; }
