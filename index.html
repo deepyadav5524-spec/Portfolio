@@ -135,12 +135,12 @@
               <p class="project__tag">03 / Structural analysis project</p>
               <h3>CubeSat Structural Analysis</h3>
               <p>Finite element analysis to investigate structural response using ANSYS Mechanical.</p>
-              <ul class="tags"><li>FEA</li><li>Modal analysis</li></ul>
+              <ul class="tags"><li>Static structural FEA</li><li>Stress &amp; deformation</li></ul>
               <details>
                 <summary>View project scope</summary>
                 <ul class="ticks">
                   <li>Investigated stress and deformation.</li>
-                  <li>Used modal analysis to assess structural response.</li>
+                  <li>Documented static structural results across three coursework cases.</li>
                   <li>Academic analysis project.</li>
                 </ul>
               </details>
@@ -200,6 +200,25 @@
             <div><strong>~20</strong><span>custom mechanical components developed</span></div>
           </div>
 
+          <div class="project-outlook">
+            <section class="project-outlook__panel" aria-labelledby="machine-impact">
+              <p class="project-outlook__label">Completed work</p>
+              <h4 id="machine-impact">Outcomes &amp; impact</h4>
+              <p>Translated a four-operation packaging concept into an assembled team prototype, supported by CAD assemblies, fabrication drawings and a master BOM.</p>
+              <p>My work connected component design, fixture positioning and assembly requirements, giving the team a practical basis for fabrication and troubleshooting.</p>
+              <p class="project-outlook__scope">The demonstrated outcome is prototype integration; throughput, filling accuracy and labour savings need measured trials.</p>
+            </section>
+            <section class="project-outlook__panel" aria-labelledby="machine-next">
+              <p class="project-outlook__label">Proposed next steps</p>
+              <h4 id="machine-next">Future development</h4>
+              <ol class="steps">
+                <li>Review pinch points, guarding and pneumatic isolation before further trials.</li>
+                <li>Improve bottle location and fixture adjustment, then check positioning repeatability.</li>
+                <li>Run repeat trials to measure fill variation, insertion consistency, closure quality and cycle time before considering automated transfer.</li>
+              </ol>
+            </section>
+          </div>
+
           <h4>Machine layout and process sequence</h4>
           <div class="gallery gallery--diagram">
             <figure><img src="assets/machine-layout.png" alt="Flowchart of the four-station process: liquid filling, wick pressing, bung pressing and roller capping" loading="lazy"><figcaption><b>Process layout.</b> Station 1 fills the bottle on its fixture; Station 2 presses the wick into the bung; Station 3 presses the bung into the filled bottle; Station 4 roller-caps it.</figcaption></figure>
@@ -240,6 +259,25 @@
             <figure><img src="assets/dpec-temperature.png" alt="COMSOL surface temperature along the cooling channel" loading="lazy"><figcaption><b>Temperature field.</b> Spatial cooling along the modelled channel. Dissertation Fig. 5.</figcaption></figure>
             <figure><img src="assets/dpec-velocity.png" alt="COMSOL channel velocity field" loading="lazy"><figcaption><b>Velocity field.</b> Flow distribution from the 2D model. Dissertation Fig. 4.</figcaption></figure>
             <figure><img src="assets/dpec-vapour.png" alt="COMSOL water vapour concentration field" loading="lazy"><figcaption><b>Vapour concentration.</b> Working-channel mass-transfer output. Dissertation Fig. 6.</figcaption></figure>
+          </div>
+
+          <div class="project-outlook">
+            <section class="project-outlook__panel" aria-labelledby="cooling-impact">
+              <p class="project-outlook__label">Completed modelling</p>
+              <h4 id="cooling-impact">Outcomes &amp; impact</h4>
+              <p>The 1D model predicted an outlet temperature of approximately 21-22 °C from a 38 °C inlet under the reported conditions, a modelled temperature reduction of approximately 16-17 °C.</p>
+              <p>Combined a simpler channel model with 2D temperature, airflow and vapour fields to examine cooling behaviour. This provides a basis for screening design choices before building a test rig.</p>
+              <p class="project-outlook__scope">These are numerical outcomes. Energy savings and physical cooling performance remain to be established through experiments.</p>
+            </section>
+            <section class="project-outlook__panel" aria-labelledby="cooling-next">
+              <p class="project-outlook__label">Proposed next steps</p>
+              <h4 id="cooling-next">Future development</h4>
+              <ol class="steps">
+                <li>Compare both models at matched inputs and document mesh and numerical convergence.</li>
+                <li>Study inlet humidity, airflow and channel geometry to map cooling performance and pressure-drop trade-offs.</li>
+                <li>Validate against a test rig, including temperature, humidity, pressure drop, water use and fan/pump power.</li>
+              </ol>
+            </section>
           </div>
 
           <h4>Reported performance by model case</h4>
@@ -292,6 +330,25 @@
           </div>
           <p class="note"><b>Case-specific simulation results.</b> Values are transcribed from the coursework report result tables. Each case has its own setup; the differences do not establish a design improvement. A strength or safety-factor conclusion requires checks against the relevant material, failure criteria and loading assumptions. This is academic simulation work, not flight qualification or professional aerospace experience.</p>
 
+          <div class="project-outlook">
+            <section class="project-outlook__panel" aria-labelledby="cubesat-impact">
+              <p class="project-outlook__label">Completed analysis</p>
+              <h4 id="cubesat-impact">Outcomes &amp; impact</h4>
+              <p>Quantified stress and displacement across three static structural coursework cases. Case 1b reported 20.674 MPa maximum equivalent stress and 0.08151 mm maximum deformation.</p>
+              <p>The contour plots provide a basis for reviewing where the assembly responds most strongly to the specified loading and where further investigation should focus.</p>
+              <p class="project-outlook__scope">The cases do not demonstrate an optimised design. Material allowables, model verification and mission-specific requirements are needed for an acceptance decision.</p>
+            </section>
+            <section class="project-outlook__panel" aria-labelledby="cubesat-next">
+              <p class="project-outlook__label">Proposed next steps</p>
+              <h4 id="cubesat-next">Future development</h4>
+              <ol class="steps">
+                <li>Check mesh convergence and sensitivity to contacts, constraints and load application.</li>
+                <li>Assess component stresses against appropriate material allowables and calculate margins for defined load cases.</li>
+                <li>Extend the documented evidence to modal and vibration analysis, then compare candidate geometry changes under matched conditions.</li>
+              </ol>
+            </section>
+          </div>
+
           <details class="more">
             <summary>Case 1b setup recorded in the report</summary>
             <ul class="ticks">
@@ -332,6 +389,25 @@
             <li>Contributed to team prototype fabrication, assembly and operation.</li>
           </ul>
             </div>
+          </div>
+
+          <div class="project-outlook">
+            <section class="project-outlook__panel" aria-labelledby="paperplate-impact">
+              <p class="project-outlook__label">Completed work</p>
+              <h4 id="paperplate-impact">Outcomes &amp; impact</h4>
+              <p>Translated the supporting-frame design into a fabricated structure within a functioning team prototype, integrating the forming dies, foot lever and return mechanism.</p>
+              <p>The project gave me practical experience connecting CAD layout, fabrication constraints, component positioning and operator access.</p>
+              <p class="project-outlook__scope">Prototype operation is demonstrated; production capacity, operating cost and ergonomic improvements have not been quantified.</p>
+            </section>
+            <section class="project-outlook__panel" aria-labelledby="paperplate-next">
+              <p class="project-outlook__label">Proposed next steps</p>
+              <h4 id="paperplate-next">Future development</h4>
+              <ol class="steps">
+                <li>Recreate the CAD assembly and drawings from verified dimensions, then assess frame loading and lever force.</li>
+                <li>Review guarding, hot-surface protection and temperature control before further operation.</li>
+                <li>Measure forming consistency, cycle time and operator effort to guide fixture and mechanism improvements.</li>
+              </ol>
+            </section>
           </div>
 
           <h4>Main components</h4>
