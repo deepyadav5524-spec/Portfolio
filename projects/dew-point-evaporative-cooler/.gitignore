@@ -1,0 +1,10 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+*.autosave
+
+# OS
+.DS_Store
+Thumbs.db

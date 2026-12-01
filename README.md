@@ -45,3 +45,8 @@ Open `index.html` in a browser, or run `python -m http.server` in this folder an
 ## Deploy
 
 Netlify → Add new site → Import an existing project → GitHub → select this repo. Leave the build command empty; publish directory is `.` (already set in `netlify.toml`). Every push to `main` redeploys automatically.
+
+## Detailed engineering projects
+
+- [Semi-automatic liquid filling machine](projects/semi-automatic-liquid-filling-machine/): design rationale, four-station prototype, personal contribution, photographs and proposed verification plan.
+- [Dew-point evaporative cooler](projects/dew-point-evaporative-cooler/): MATLAB code, native COMSOL model, numerical results, assumptions and validation roadmap.

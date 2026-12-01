@@ -1,0 +1,23 @@
+{
+  "method": "Python equivalent of supplied MATLAB equations; scipy.optimize.brentq for enthalpy root; not native MATLAB execution",
+  "inputs": {
+    "N": 80,
+    "L_m": 0.8,
+    "H_m": 0.004,
+    "W_m": 0.2,
+    "inlet_temperature_degC": 38,
+    "relative_humidity": 0.2,
+    "mass_flow_kg_s": 0.117,
+    "h_factor": 3.2,
+    "approach": 0.15
+  },
+  "outputs": {
+    "wet_bulb_reference_degC": 20.610351445221063,
+    "Re": 62003.179650238475,
+    "h_W_m2K": 1488.988362321378,
+    "outlet_temperature_degC": 21.09022577527633,
+    "wet_bulb_effectiveness": 0.9724045987160913,
+    "cooling_W": 1990.3142457984256,
+    "recurrence_beta": 0.04442725140474293
+  }
+}
