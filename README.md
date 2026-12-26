@@ -50,3 +50,10 @@ Netlify → Add new site → Import an existing project → GitHub → select th
 
 - [Semi-automatic liquid filling machine](projects/semi-automatic-liquid-filling-machine/): design rationale, four-station prototype, personal contribution, photographs and proposed verification plan.
 - [Dew-point evaporative cooler](projects/dew-point-evaporative-cooler/): MATLAB code, native COMSOL model, numerical results, assumptions and validation roadmap.
+
+## Manufacturing development and quality
+
+- [STULZ process improvement](projects/manufacturing-process-improvement/README.md)
+- [Arora NDT applications](projects/ndt-application-engineering/README.md)
+- [Independent AS9100 learning exercise](projects/quality-engineering-as9100/README.md)
+- [Electroforming desk study](projects/electroforming-process-study/README.md)
