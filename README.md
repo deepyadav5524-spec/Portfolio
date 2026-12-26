@@ -56,4 +56,3 @@ Netlify → Add new site → Import an existing project → GitHub → select th
 - [STULZ process improvement](projects/manufacturing-process-improvement/README.md)
 - [Arora NDT applications](projects/ndt-application-engineering/README.md)
 - [Independent AS9100 learning exercise](projects/quality-engineering-as9100/README.md)
-- [Electroforming desk study](projects/electroforming-process-study/README.md)
