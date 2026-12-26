@@ -97,3 +97,10 @@ The native CAD assemblies, fabrication drawings and original BOM are not include
 **Portfolio:** [Detailed machine case study](https://portfoliodeepchand.netlify.app/#machine-case)
 
 This is team academic/industry-sponsored work. No blanket open-source licence is applied to the team design or third-party publication.
+
+## Retrospective manufacturing quality documentation
+
+- [Preliminary PFMEA](docs/pfmea.md)
+- [Proposed control plan](docs/control-plan.md)
+
+These are retrospective development exercises, not original production-approved documents.
